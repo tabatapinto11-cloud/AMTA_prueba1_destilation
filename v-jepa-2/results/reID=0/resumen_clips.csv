@@ -1,0 +1,4 @@
+clip_id,location_type,width,height,fps_video,frames_totales,frames_analizados,frames_descartados,pct_analizado,detecciones,personas_unicas,max_simultaneas,conf_media,entradas,salidas,cruzaron_linea,reenganches_reid,cpu_ms_motion,gpu_ms_person,cpu_ms_tracking,cpu_ms_conteo,gpu_ms_reid,wall_ms,fps_pipeline,cpu_ms_por_frame,gpu_ms_por_frame_analizado,costo_usd_cpu,costo_usd_gpu
+clip_tienda_1,store,1280,720,29.988,2576,2339,207,91.87,6146,42,6,0.7478,4,1,5,0,213811.438,1336276.632,169.565,8292.223,0.0,1575357.011,1.64,86.286,571.303,0.0,0.0
+clip_tienda_2,store,1270,720,13.084,1452,1267,155,89.1,8953,131,13,0.5931,5,4,9,0,152860.677,774557.342,164.779,7663.847,0.0,945390.176,1.54,110.668,611.332,0.0,0.0
+clip_tienda_3,store,1280,720,30.0,1810,1368,412,76.85,4655,45,6,0.6773,3,3,6,0,130759.469,782993.456,116.506,4863.265,0.0,928300.624,1.95,74.994,572.364,0.0,0.0

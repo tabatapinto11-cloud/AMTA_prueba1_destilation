@@ -55,7 +55,7 @@ class PersonConfig:
     conf: float = float(os.environ.get("AMTA_CONF", "0.35"))
     iou: float = float(os.environ.get("AMTA_IOU", "0.70"))
     # "0" = primera GPU, "cpu" = sin GPU. El Nivel 2 esta pensado para GPU.
-    device: str = os.environ.get("AMTA_DEVICE", "0")
+    device: str = os.environ.get("AMTA_DEVICE", "cpu")
 
 
 @dataclass

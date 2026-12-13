@@ -4,149 +4,149 @@
     "imgsz": 640,
     "iou_min": 0.5,
     "conf_piso": 0.05,
-    "n_frames": 31,
+    "n_frames": 0,
     "n_personas": 50
   },
   "detector_solo": {
     "0.1": {
-      "tp": 19,
-      "fp": 6,
+      "tp": 0,
+      "fp": 0,
       "fn": 0,
-      "ignoradas": 8,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.2": {
-      "tp": 19,
-      "fp": 2,
+      "tp": 0,
+      "fp": 0,
       "fn": 0,
-      "ignoradas": 5,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.25": {
-      "tp": 19,
-      "fp": 1,
+      "tp": 0,
+      "fp": 0,
       "fn": 0,
-      "ignoradas": 5,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.3": {
-      "tp": 19,
-      "fp": 1,
+      "tp": 0,
+      "fp": 0,
       "fn": 0,
-      "ignoradas": 5,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.35": {
-      "tp": 19,
-      "fp": 1,
+      "tp": 0,
+      "fp": 0,
       "fn": 0,
-      "ignoradas": 4,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.4": {
-      "tp": 19,
-      "fp": 1,
+      "tp": 0,
+      "fp": 0,
       "fn": 0,
-      "ignoradas": 3,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.5": {
-      "tp": 19,
+      "tp": 0,
       "fp": 0,
       "fn": 0,
-      "ignoradas": 3,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.6": {
-      "tp": 19,
+      "tp": 0,
       "fp": 0,
       "fn": 0,
-      "ignoradas": 2,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.7": {
-      "tp": 19,
+      "tp": 0,
       "fp": 0,
       "fn": 0,
-      "ignoradas": 1,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.8": {
-      "tp": 18,
+      "tp": 0,
       "fp": 0,
-      "fn": 1,
+      "fn": 0,
       "ignoradas": 0,
       "meta": {}
     }
   },
   "sistema_completo": {
     "0.1": {
-      "tp": 19,
-      "fp": 6,
-      "fn": 18,
-      "ignoradas": 8,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.2": {
-      "tp": 19,
-      "fp": 2,
-      "fn": 18,
-      "ignoradas": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.25": {
-      "tp": 19,
-      "fp": 1,
-      "fn": 18,
-      "ignoradas": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.3": {
-      "tp": 19,
-      "fp": 1,
-      "fn": 18,
-      "ignoradas": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.35": {
-      "tp": 19,
-      "fp": 1,
-      "fn": 18,
-      "ignoradas": 4,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.4": {
-      "tp": 19,
-      "fp": 1,
-      "fn": 18,
-      "ignoradas": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.5": {
-      "tp": 19,
+      "tp": 0,
       "fp": 0,
-      "fn": 18,
-      "ignoradas": 3,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.6": {
-      "tp": 19,
+      "tp": 0,
       "fp": 0,
-      "fn": 18,
-      "ignoradas": 2,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.7": {
-      "tp": 19,
+      "tp": 0,
       "fp": 0,
-      "fn": 18,
-      "ignoradas": 1,
+      "fn": 0,
+      "ignoradas": 0,
       "meta": {}
     },
     "0.8": {
-      "tp": 18,
+      "tp": 0,
       "fp": 0,
-      "fn": 19,
+      "fn": 0,
       "ignoradas": 0,
       "meta": {}
     }

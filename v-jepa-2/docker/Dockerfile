@@ -16,7 +16,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # torch primero y desde el indice cu121: si se deja que ultralytics lo resuelva,
 # pip baja la build de CPU y la GPU queda sin usar sin avisar.
 RUN pip install --no-cache-dir \
-        --index-url https://download.pytorch.org/whl/cu121 \
+        --index-url https://download.pytorch.org/whl/cpu \
         torch==2.4.1 torchvision==0.19.1
 
 # ultralytics trae YOLO11-seg, YOLO-World y ByteTrack: los mismos modelos y el

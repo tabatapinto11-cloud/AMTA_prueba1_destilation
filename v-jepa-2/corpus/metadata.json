@@ -1,7 +1,70 @@
 {
   "schema_version": 1,
-  "n_clips": 185,
+  "n_clips": 188,
   "clips": [
+    {
+      "clip_id": "clip_tienda_1",
+      "filename": "clip_tienda_1.mp4",
+      "source": "tienda",
+      "camera_height": "ceiling",
+      "lighting": "bright",
+      "crowd_density": "sparse",
+      "location_type": "store",
+      "duration_s": 85.97,
+      "width": 1280,
+      "height": 720,
+      "fps": 29.988,
+      "codec": "h264",
+      "n_frames": 2576,
+      "sha256": "9691598a0a8a4d449b04f8ea75fc46177306c63820b2db16331c2275a0df2fe8",
+      "license": "privada",
+      "notes": "",
+      "meta": {
+        "lighting_declarado": true
+      }
+    },
+    {
+      "clip_id": "clip_tienda_2",
+      "filename": "clip_tienda_2.mp4",
+      "source": "tienda",
+      "camera_height": "ceiling",
+      "lighting": "bright",
+      "crowd_density": "sparse",
+      "location_type": "store",
+      "duration_s": 111.068,
+      "width": 1270,
+      "height": 720,
+      "fps": 13.084,
+      "codec": "h264",
+      "n_frames": 1452,
+      "sha256": "cfffea56ebc5e8537c53b47f99b18e410e4a4aa044f5e1659c9473c248280802",
+      "license": "privada",
+      "notes": "",
+      "meta": {
+        "lighting_declarado": true
+      }
+    },
+    {
+      "clip_id": "clip_tienda_3",
+      "filename": "clip_tienda_3.mp4",
+      "source": "tienda",
+      "camera_height": "ceiling",
+      "lighting": "bright",
+      "crowd_density": "sparse",
+      "location_type": "store",
+      "duration_s": 60.428,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "codec": "h264",
+      "n_frames": 1810,
+      "sha256": "f72653cb60007cad9dd23c18155d15d930f259e69916af1065fdf06dd3fbd06f",
+      "license": "privada",
+      "notes": "",
+      "meta": {
+        "lighting_declarado": true
+      }
+    },
     {
       "clip_id": "normal_normal-1",
       "filename": "normal_normal-1.mp4",

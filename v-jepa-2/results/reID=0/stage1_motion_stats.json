@@ -1,0 +1,2652 @@
+{
+  "protocolo": {
+    "history": 500,
+    "var_threshold": 16.0,
+    "min_area_frac": 0.0016,
+    "warmup_frames": 30,
+    "flicker_fg_ratio": 0.5,
+    "cv_num_threads": 1,
+    "cpu_usd_per_hour": 0.0
+  },
+  "n_clips": 188,
+  "t_total_s": 524.242,
+  "por_clip": [
+    {
+      "clip_id": "clip_tienda_1",
+      "total_frames": 2576,
+      "warmup_frames": 30,
+      "frames_kept": 2339,
+      "frames_discarded": 207,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 8.13,
+      "pct_motion": 91.87,
+      "cpu_time_ms": 230285.595,
+      "meta": {}
+    },
+    {
+      "clip_id": "clip_tienda_2",
+      "total_frames": 1452,
+      "warmup_frames": 30,
+      "frames_kept": 1267,
+      "frames_discarded": 155,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 10.9,
+      "pct_motion": 89.1,
+      "cpu_time_ms": 162840.547,
+      "meta": {}
+    },
+    {
+      "clip_id": "clip_tienda_3",
+      "total_frames": 1810,
+      "warmup_frames": 30,
+      "frames_kept": 1368,
+      "frames_discarded": 412,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 23.15,
+      "pct_motion": 76.85,
+      "cpu_time_ms": 145179.339,
+      "meta": {}
+    },
+    {
+      "clip_id": "normal_normal-1",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-1.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-10",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-10.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-11",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-11.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-12",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-12.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-13",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-13.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-14",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-14.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-15",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-15.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-16",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-16.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-17",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-17.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-18",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-18.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-19",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-19.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-2",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-2.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-20",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-20.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-21",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-21.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-22",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-22.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-23",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-23.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-24",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-24.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-25",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-25.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-26",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-26.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-27",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-27.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-28",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-28.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-29",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-29.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-3",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-3.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-30",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-30.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-31",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-31.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-32",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-32.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-33",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-33.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-34",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-34.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-35",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-35.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-36",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-36.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-37",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-37.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-38",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-38.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-39",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-39.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-4",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-4.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-40",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-40.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-41",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-41.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-42",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-42.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-43",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-43.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-44",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-44.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-45",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-45.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-46",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-46.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-47",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-47.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-48",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-48.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-49",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-49.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-5",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-5.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-50",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-50.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-51",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-51.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-52",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-52.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-53",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-53.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-54",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-54.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-55",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-55.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-56",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-56.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-57",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-57.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-58",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-58.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-59",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-59.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-6",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-6.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-60",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-60.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-61",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-61.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-62",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-62.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-63",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-63.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-64",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-64.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-65",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-65.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-66",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-66.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-67",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-67.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-68",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-68.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-69",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-69.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-7",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-7.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-70",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-70.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-71",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-71.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-72",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-72.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-73",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-73.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-74",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-74.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-75",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-75.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-76",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-76.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-77",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-77.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-78",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-78.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-79",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-79.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-8",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-8.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-80",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-80.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-81",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-81.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-82",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-82.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-83",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-83.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-84",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-84.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-85",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-85.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-86",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-86.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-87",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-87.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-88",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-88.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-89",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-89.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-9",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-9.mp4"
+      }
+    },
+    {
+      "clip_id": "normal_normal-90",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/normal_normal-90.mp4"
+      }
+    },
+    {
+      "clip_id": "retail_iprox_caja",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/retail_iprox_caja.mp4"
+      }
+    },
+    {
+      "clip_id": "retail_iprox_tienda",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/retail_iprox_tienda.mp4"
+      }
+    },
+    {
+      "clip_id": "retail_usa_tienda",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/retail_usa_tienda.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-1",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-1.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-10",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-10.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-11",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-11.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-12",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-12.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-13",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-13.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-14",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-14.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-15",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-15.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-16",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-16.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-17",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-17.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-18",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-18.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-19",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-19.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-2",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-2.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-20",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-20.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-21",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-21.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-22",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-22.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-23",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-23.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-24",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-24.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-25",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-25.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-26",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-26.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-27",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-27.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-28",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-28.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-29",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-29.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-3",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-3.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-30",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-30.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-31",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-31.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-32",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-32.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-33",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-33.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-34",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-34.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-35",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-35.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-36",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-36.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-37",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-37.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-38",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-38.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-39",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-39.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-4",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-4.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-40",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-40.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-41",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-41.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-42",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-42.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-43",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-43.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-44",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-44.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-45",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-45.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-46",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-46.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-47",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-47.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-48",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-48.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-5",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-5.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-50",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-50.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-51",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-51.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-52",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-52.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-53",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-53.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-54",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-54.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-55",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-55.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-56",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-56.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-57",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-57.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-58",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-58.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-59",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-59.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-6",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-6.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-60",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-60.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-61",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-61.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-62",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-62.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-63",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-63.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-64",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-64.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-65",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-65.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-66",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-66.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-67",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-67.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-68",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-68.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-69",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-69.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-7",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-7.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-70",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-70.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-71",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-71.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-72",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-72.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-73",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-73.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-74",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-74.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-75",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-75.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-76",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-76.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-77",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-77.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-78",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-78.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-79",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-79.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-8",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-8.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-80",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-80.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-81",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-81.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-82",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-82.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-83",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-83.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-84",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-84.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-85",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-85.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-86",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-86.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-87",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-87.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-88",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-88.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-89",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-89.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-9",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-9.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-90",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-90.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-91",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-91.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-92",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-92.mp4"
+      }
+    },
+    {
+      "clip_id": "shoplifting_shoplifting-93",
+      "total_frames": 0,
+      "warmup_frames": 0,
+      "frames_kept": 0,
+      "frames_discarded": 0,
+      "flicker_suspect_frames": 0,
+      "pct_discarded": 0.0,
+      "pct_motion": 0.0,
+      "cpu_time_ms": 0.0,
+      "meta": {
+        "error": "no se pudo abrir /app/corpus/raw/shoplifting_shoplifting-93.mp4"
+      }
+    }
+  ],
+  "costo_por_stage": {
+    "motion_detection": {
+      "n_eventos": 3,
+      "cpu_total_ms": 538305.481,
+      "cpu_medio_ms": 179435.1603,
+      "wall_total_ms": 520155.862,
+      "cost_usd_total": 0.0,
+      "gpu_total_ms": 0.0,
+      "gpu_medio_ms": 0.0
+    }
+  }
+}

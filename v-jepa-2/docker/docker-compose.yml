@@ -63,8 +63,8 @@ services:
       # yolo11 (clases COCO, rapido) o yoloworld (open-vocab por texto).
       AMTA_DETECTOR: ${AMTA_DETECTOR:-yolo11}
       AMTA_DEVICE: ${AMTA_DEVICE:-0}
-      NVIDIA_VISIBLE_DEVICES: all
-      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+      NVIDIA_VISIBLE_DEVICES: cpu
+      #NVIDIA_DRIVER_CAPABILITIES: compute,utility
     # El Nivel 2 corre en la GPU. Sin una, arrancar con AMTA_DEVICE=cpu.
     #
     # Se usa `runtime: nvidia` y NO el bloque `deploy.resources.reservations`,
@@ -77,7 +77,7 @@ services:
     # El runtime legacy lee /proc/devices directo y crea el nodo bien.
     #
     # Para volver a la forma moderna: sudo nvidia-ctk cdi generate --output=/etc/cdi/nvidia.yaml
-    runtime: nvidia
+    #runtime: nvidia
     command: ["sleep", "infinity"]
 
   # La misma imagen que `cascade`, pero sirviendo el pipeline por HTTP.
@@ -100,9 +100,9 @@ services:
       AMTA_CV_THREADS: ${AMTA_CV_THREADS:-1}
       AMTA_DETECTOR: ${AMTA_DETECTOR:-yolo11}
       AMTA_DEVICE: ${AMTA_DEVICE:-0}
-      NVIDIA_VISIBLE_DEVICES: all
-      NVIDIA_DRIVER_CAPABILITIES: compute,utility
-    runtime: nvidia
+      NVIDIA_VISIBLE_DEVICES: cpu
+      #NVIDIA_DRIVER_CAPABILITIES: compute,utility
+    #runtime: nvidia
     # Como no-root, por lo mismo que el Dockerfile ya explica: /app esta montado
     # desde el host y todo lo que la API escriba ahi —los videos de POST
     # /jobs/video, results/costs.db— quedaria de root y el usuario no podria ni

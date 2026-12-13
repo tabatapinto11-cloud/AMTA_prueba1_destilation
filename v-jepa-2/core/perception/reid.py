@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import os
 from dataclasses import dataclass, field
+from pathlib import Path
 
 import cv2
 import numpy as np
@@ -43,13 +44,39 @@ from core.types import Detection
 # HF_TOKEN; el resto del pipeline no cambia. Puede importar para el resultado: la
 # mejora de v3 es justo en dense features, que es lo que usa la re-identificacion.
 MODELO_POR_DEFECTO = os.environ.get("AMTA_REID_MODELO", "facebook/dinov2-small")
+IMAGENET_MEAN = (0.485, 0.456, 0.406)
+IMAGENET_STD = (0.229, 0.224, 0.225)
+REID_IMG_SIZE = 224
+
+
+def es_modelo_torchscript(modelo: str) -> bool:
+    """True si `modelo` apunta a un checkpoint TorchScript local (.pt)."""
+    return Path(modelo).suffix.lower() == ".pt"
+
+
+def preprocesar_recortes(recortes: list[np.ndarray], imgsz: int = REID_IMG_SIZE):
+    """Preprocesa recortes HxWx3 uint8 a tensor [N, 3, imgsz, imgsz] normalizado (ImageNet)."""
+    import torch
+    from torchvision import transforms
+
+    tf = transforms.Compose([
+        transforms.Resize((imgsz, imgsz), antialias=True),
+        transforms.Normalize(mean=IMAGENET_MEAN, std=IMAGENET_STD),
+    ])
+    tensores = [
+        tf(torch.from_numpy(np.ascontiguousarray(r)).permute(2, 0, 1).float().div_(255.0))
+        for r in recortes
+    ]
+    return torch.stack(tensores, dim=0)
 
 
 @dataclass
 class ReIdConfig:
     """Parametros del Nivel 3."""
 
-    modelo: str = MODELO_POR_DEFECTO
+    modelo: str = field(
+        default_factory=lambda: os.environ.get("AMTA_REID_MODELO", MODELO_POR_DEFECTO)
+    )
     # Similitud coseno minima para dar por buena una re-identificacion.
     #
     # 0.50 NO es a ojo: sale de core.cascade.eval.calibrar_reid sobre los clips de
@@ -111,7 +138,12 @@ class ReIdentificador:
                  device: str = "0") -> None:
         self.cfg = cfg or ReIdConfig()
         self.fps = max(1.0, fps)
-        self.device = f"cuda:{device}" if device not in ("cpu", "") else "cpu"
+        if device in ("cpu", ""):
+            self.device = "cpu"
+        elif device.startswith("cuda"):
+            self.device = device
+        else:
+            self.device = f"cuda:{device}"
         self.ventana_frames = int(round(self.cfg.ventana_s * self.fps))
         self.refresco_frames = max(1, int(round(self.cfg.refresco_s * self.fps)))
         self.gpu_time_ms = 0.0  # de la ultima llamada, lo lee el medidor
@@ -119,6 +151,7 @@ class ReIdentificador:
         self.n_reenganches = 0  # cuantas veces se recupero un ID
         self._proc = None
         self._modelo = None
+        self._es_ts = False
         self.reset()
 
     def reset(self) -> None:
@@ -131,8 +164,19 @@ class ReIdentificador:
     # ---- modelo ------------------------------------------------------------
 
     def _cargar(self):
-        """Carga perezosa: importar transformers arrastra medio torch."""
+        """Carga perezosa: TorchScript local (.pt) sin transformers, o HuggingFace."""
         import torch
+
+        self._torch = torch
+        if es_modelo_torchscript(self.cfg.modelo):
+            ruta = Path(self.cfg.modelo)
+            if not ruta.is_file():
+                raise FileNotFoundError(f"Modelo ReID TorchScript no encontrado: {ruta}")
+            self._modelo = torch.jit.load(str(ruta), map_location=self.device).eval()
+            self._proc = preprocesar_recortes
+            self._es_ts = True
+            return
+
         from transformers import AutoImageProcessor, AutoModel
 
         self._proc = AutoImageProcessor.from_pretrained(self.cfg.modelo)
@@ -140,7 +184,7 @@ class ReIdentificador:
         # half en GPU: el embedding es para comparar por coseno, no necesita fp32,
         # y a la 2060 le sobra poco de VRAM con el detector cargado al lado.
         self._modelo = m.half().to(self.device) if "cuda" in self.device else m.to(self.device)
-        self._torch = torch
+        self._es_ts = False
 
     def _embeber(self, recortes: list[np.ndarray]) -> np.ndarray:
         """Devuelve un vector L2-normalizado por recorte, en un solo forward."""
@@ -151,11 +195,15 @@ class ReIdentificador:
         torch = self._torch
         t0 = time.perf_counter_ns()
         with torch.inference_mode():
-            x = self._proc(images=recortes, return_tensors="pt")
-            x = {k: v.to(self.device) for k, v in x.items()}
-            if "cuda" in self.device:
-                x = {k: (v.half() if v.is_floating_point() else v) for k, v in x.items()}
-            salida = self._modelo(**x).last_hidden_state[:, 0]  # token CLS
+            if self._es_ts:
+                x = self._proc(recortes).to(self.device)
+                salida = self._modelo(x)
+            else:
+                x = self._proc(images=recortes, return_tensors="pt")
+                x = {k: v.to(self.device) for k, v in x.items()}
+                if "cuda" in self.device:
+                    x = {k: (v.half() if v.is_floating_point() else v) for k, v in x.items()}
+                salida = self._modelo(**x).last_hidden_state[:, 0]  # token CLS
             salida = torch.nn.functional.normalize(salida.float(), dim=1)
             if "cuda" in self.device:
                 torch.cuda.synchronize()
